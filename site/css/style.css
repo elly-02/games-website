@@ -102,3 +102,23 @@ input {
 @media (max-width: 420px) {
   body { width: auto; min-height: 0; margin: 0; border: 0; outline: 0; }
 }
+
+/* Knight Battle: the two fighters */
+.arena { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
+
+.fighter { position: relative; }
+.fighter img { display: block; width: 100%; transition: opacity 0.4s; }
+.fighter .bar { margin: 6px 0; }
+
+#knight { scale: -1 1; } /* flip the knight to face the goblin */
+.fighter img.defeated { opacity: 0.2; }
+
+.damage {
+  position: absolute;
+  top: -14px;
+  width: 100%;
+  left: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  opacity: 0;
+}

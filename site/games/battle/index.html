@@ -8,22 +8,32 @@
 </head>
 <body>
   <h1>Knight Battle</h1>
-  <img class="hero" src="../../images/knight.svg" alt="Your knight">
 
   <div class="label"><span id="level"></span><span id="exp"></span></div>
   <div class="bar"><span id="exp-bar"></span></div>
 
-  <div class="label"><span>You</span><span id="hero-hp"></span></div>
-  <div class="bar"><span id="hero-bar"></span></div>
-
-  <div class="label"><span>Goblin</span><span id="enemy-hp"></span></div>
-  <div class="bar"><span id="enemy-bar"></span></div>
+  <div class="arena">
+    <div class="fighter">
+      <span class="damage" id="knight-damage"></span>
+      <img id="knight" src="../../images/knight.svg" alt="Your knight">
+      <strong>You</strong>
+      <div class="bar"><span id="hero-bar"></span></div>
+      <span id="hero-hp"></span>
+    </div>
+    <div class="fighter">
+      <span class="damage" id="goblin-damage"></span>
+      <img id="goblin" src="../../images/goblin.svg" alt="Goblin with a club">
+      <strong>Goblin</strong>
+      <div class="bar"><span id="enemy-bar"></span></div>
+      <span id="enemy-hp"></span>
+    </div>
+  </div>
 
   <p id="message" aria-live="polite"></p>
 
   <div class="actions">
     <button id="sword"><img src="../../images/sword.svg" alt="">Attack</button>
-    <button id="potion"><img src="../../images/potion.svg" alt="">Heal</button>
+    <button id="potion"><img src="../../images/potion.svg" alt="">Heal (<span id="potions"></span>)</button>
     <button id="shield"><img src="../../images/shield.svg" alt="">Block</button>
   </div>
   <button id="next">Next battle</button>
