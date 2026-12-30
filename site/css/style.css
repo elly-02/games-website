@@ -1,0 +1,44 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+  text-align: center;
+  background: #14213d;
+  color: white;
+}
+
+a { color: #fca311; }
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  padding: 40px 16px;
+  border-radius: 12px;
+  background: #24365f;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+button, input {
+  padding: 10px 16px;
+  font-size: 1rem;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  gap: 6px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+#board button {
+  height: 90px;
+  padding: 0;
+  font-size: 2rem;
+}
