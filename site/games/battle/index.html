@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knight Battle</title>
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <h1>Knight Battle</h1>
+  <img class="hero" src="../../images/knight.svg" alt="Your knight">
+
+  <div class="label"><span id="level"></span><span id="exp"></span></div>
+  <div class="bar"><span id="exp-bar"></span></div>
+
+  <div class="label"><span>You</span><span id="hero-hp"></span></div>
+  <div class="bar"><span id="hero-bar"></span></div>
+
+  <div class="label"><span>Goblin</span><span id="enemy-hp"></span></div>
+  <div class="bar"><span id="enemy-bar"></span></div>
+
+  <p id="message" aria-live="polite"></p>
+
+  <div class="actions">
+    <button id="sword"><img src="../../images/sword.svg" alt="">Attack</button>
+    <button id="potion"><img src="../../images/potion.svg" alt="">Heal</button>
+    <button id="shield"><img src="../../images/shield.svg" alt="">Block</button>
+  </div>
+  <button id="next">Next battle</button>
+  <p><a href="../../">Back to all games</a></p>
+  <script src="game.js"></script>
+</body>
+</html>

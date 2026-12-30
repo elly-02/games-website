@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="white" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <!-- stars -->
+  <path fill="#111" d="M30 28q3 14 16 17q-13 3-16 17q-3-14-16-17q13-3 16-17zM212 150q3 14 16 17q-13 3-16 17q-3-14-16-17q13-3 16-17z"/>
+  <!-- legs and boots -->
+  <path d="M94 150h22v70H80q0-10 14-12zM122 150h22v58q14 2 14 12h-36z"/>
+  <!-- body -->
+  <path fill="#111" d="M88 92q32-12 64 0l8 62H82z"/>
+  <!-- beard, helmet, visor -->
+  <path d="M96 66h48v26q-24 20-48 0z"/>
+  <path d="M118 22q-4-16 10-18q-2 8 6 18zM92 64V46q2-26 28-26t28 26v18z"/>
+  <path d="M86 44h60v18H86zM96 48v10M106 48v10M116 48v10M126 48v10M136 48v10"/>
+  <!-- sword -->
+  <path d="M62 214l8-20 88-68 12 16-88 66z"/>
+  <path d="M150 116l8-6 26 34-8 6zM170 126l24-19 6 8-24 19z"/>
+  <circle cx="202" cy="106" r="7"/>
+  <!-- arm and hand -->
+  <path d="M150 94q24 8 28 30l-14 10q-8-14-20-16z"/>
+  <!-- shield -->
+  <path d="M48 98q24 2 46-6v44q-4 24-23 34q-21-12-23-34z"/>
+  <path d="M71 99v66M50 126h42"/>
+</svg>

@@ -1,44 +1,104 @@
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@400;800&display=swap");
+
+* { box-sizing: border-box; }
+
+html { background: #fffdfb; }
+
+/* The body is the phone */
 body {
-  font-family: system-ui, sans-serif;
-  max-width: 700px;
-  margin: 40px auto;
-  padding: 0 16px;
+  width: 370px;
+  min-height: 740px;
+  margin: 30px auto;
+  padding: 32px 24px;
+  border: 2px solid #111;
+  border-radius: 48px;
+  outline: 2px solid #111;
+  outline-offset: 7px;
+  font-family: "Unbounded", system-ui, sans-serif;
+  font-size: 0.8rem;
   text-align: center;
-  background: #14213d;
+  color: #111;
+}
+
+h1 { font-size: 1.2rem; font-weight: 800; }
+
+a { color: #111; }
+
+/* Black pill buttons */
+button, .card {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 16px;
+  border: 2px solid #111;
+  border-radius: 999px;
+  background: #111;
   color: white;
-}
-
-a { color: #fca311; }
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 16px;
-}
-
-.card {
-  padding: 40px 16px;
-  border-radius: 12px;
-  background: #24365f;
+  font: inherit;
+  font-weight: 800;
   text-decoration: none;
-  font-size: 1.2rem;
+  cursor: pointer;
 }
 
-button, input {
-  padding: 10px 16px;
-  font-size: 1rem;
+.card::before { content: "✦"; float: left; }
+.card::after { content: "✦"; float: right; }
+
+button:hover:enabled, .card:hover { background: white; color: #111; }
+button:disabled { opacity: 0.3; cursor: default; }
+:focus-visible { outline: 3px solid #888; outline-offset: 3px; }
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #111;
+  border-radius: 999px;
+  background: white;
+  font: inherit;
+  text-align: center;
 }
 
+.hero { width: 210px; }
+
+/* Tic-Tac-Toe */
 #board {
   display: grid;
   grid-template-columns: repeat(3, 90px);
-  gap: 6px;
+  gap: 8px;
   justify-content: center;
-  margin: 20px 0;
+  margin: 24px 0;
 }
 
 #board button {
   height: 90px;
+  margin: 0;
   padding: 0;
+  border-radius: 24px;
+  background: white;
+  color: #111;
   font-size: 2rem;
+}
+
+/* Knight Battle */
+.label { display: flex; justify-content: space-between; margin: 12px 0 4px; }
+
+.bar {
+  height: 14px;
+  border: 2px solid #111;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar span { display: block; height: 100%; background: #111; transition: width 0.3s; }
+
+#message { min-height: 3em; }
+
+.actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+
+.actions button { margin: 0; padding: 10px 0; background: white; color: #111; font-size: 0.65rem; }
+.actions button:hover:enabled { background: #ddd; }
+.actions img { display: block; height: 32px; margin: 0 auto 4px; }
+
+/* On a real phone, remove the drawn frame */
+@media (max-width: 420px) {
+  body { width: auto; min-height: 0; margin: 0; border: 0; outline: 0; }
 }
